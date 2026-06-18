@@ -1,0 +1,9 @@
+{
+  "name": "No-Code Dynamic Form Builder",
+  "description": "An enterprise-grade platform to build, share, customize, and analyze dynamic forms with rich fields, theme customization, security controls, and detailed analytics.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
